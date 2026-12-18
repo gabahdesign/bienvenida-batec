@@ -143,6 +143,13 @@ dialog p{margin:12px 0 20px;line-height:1.5;color:var(--muted)}
 .hint{font-size:.92rem;margin:20px 0 8px}
 .pdfView{font-weight:bold;font-size:.92rem;color:var(--accent);display:inline-block;padding:6px 0}
 @media print{dialog,dialog::backdrop{display:none!important}.network a{min-height:0}.brand svg.wordmark{width:95px}body{overflow:visible!important}}
+#grups .group summary{justify-content:space-between;gap:12px;padding:15px 8px;line-height:1.38}
+#grups .group small{display:block;color:var(--muted);font-size:.87rem;margin-top:3px}
+#grups .group summary::after{content:"+";font-size:1.45rem;color:var(--accent)}
+#grups .group[open] summary::after{content:"−"}
+#grups .group p{margin:0 8px 18px}
+#grups .group[open] strong,.body a[href="#grups"]{color:var(--accent)}
+@media print{#grups .group{break-inside:avoid}#grups .group summary{padding:5pt 0}#grups .group p{margin:0 0 6pt}#grups .group summary::after{display:none}}
 </style>
 <noscript><style>.tools,.utility,.back{display:none}</style></noscript>
 <!--
@@ -294,20 +301,14 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
 <tr><td><span lang="ca">Senderisme + TriCursa</span><span lang="es">Senderismo + TriCursa</span></td><td>Natura i Resistència</td></tr>
 <tr><td><span lang="ca">Canvi Físic</span><span lang="es">Cambio Físico</span></td><td>Fitnes, Salut i Benestar</td></tr>
 <tr><td><span lang="ca">Cultura Social + Cultura Catalana + Museus i Cultura</span><span lang="es">Cultura Social + Cultura Catalana + Museos y Cultura</span></td><td>Cultura, Història i Patrimoni</td></tr>
+<tr><td><span lang="ca">Cerca de feina</span><span lang="es">Búsqueda de empleo</span></td><td>Feina, Formació i Oportunitats</td></tr>
 </tbody></table>
-<h3>Natura i Resistència</h3>
-<p><span lang="ca">El grup de <strong>TriCursa desapareixerà</strong> i s’integrarà a l’actual grup de Senderisme. Si només sou a TriCursa, entreu al grup de Senderisme. Hi tindran cabuda el senderisme, les curses d’asfalt i de muntanya, el ciclisme, la natació, els triatlons i altres activitats de resistència, natura i aventura.</span><span lang="es">El grupo de <strong>TriCursa desaparecerá</strong> y se integrará en el actual grupo de Senderismo. Si solo estáis en TriCursa, entrad en Senderismo. Tendrán cabida el senderismo, el running, el trail running, el ciclismo, la natación, los triatlones y otras actividades de resistencia, naturaleza y aventura.</span></p>
-<h3>Fitnes, Salut i Benestar</h3>
-<p><span lang="ca">El grup de Canvi Físic només canviarà de nom. Mantindrà la temàtica i el funcionament actuals.</span><span lang="es">El grupo de Cambio Físico solo cambiará de nombre. Mantendrá su temática y funcionamiento actuales.</span></p>
-<h3>Cultura, Història i Patrimoni</h3>
-<p><span lang="ca">La fusió es farà dins del grup de <strong>Cultura Catalana</strong>. El grup de Museus desapareixerà. A més d’activitats culturals, històriques i patrimonials, també s’hi podran proposar plans de caràcter polític.</span><span lang="es">La fusión se hará dentro del grupo de <strong>Cultura Catalana</strong>. El grupo de Museos desaparecerá. Además de actividades culturales, históricas y patrimoniales, también se podrán proponer planes de carácter político.</span></p>
-<p><span lang="ca">En aquest grup caldrà comunicar-se <strong>únicament en català, tant al xat com a les quedades</strong>.</span><span lang="es">En este grupo será obligatorio comunicarse <strong>únicamente en catalán, tanto en el chat como en las quedadas</strong>.</span></p>
-<h3><span lang="ca">La resta de grups</span><span lang="es">El resto de los grupos</span></h3>
-<ul><li><span lang="ca"><strong>Xat i Plans</strong> es manté com a espai general per xerrar i proposar plans socials, festes i activitats de lleure que no encaixin en altres grups.</span><span lang="es"><strong>Xat i Plans</strong> se mantiene como espacio general para charlar y proponer planes sociales, fiestas y actividades de ocio que no encajen en otros grupos.</span></li>
-<li><span lang="ca"><strong>Cerca de feina</strong> i <strong>Stickers</strong> es mantindran.</span><span lang="es"><strong>Cerca de feina</strong> y <strong>Stickers</strong> se mantendrán.</span></li>
-<li><span lang="ca"><strong>+30</strong> s’eliminarà.</span><span lang="es"><strong>+30</strong> se eliminará.</span></li>
-<li><span lang="ca"><strong>Roca360</strong> continuarà funcionant de manera independent i sense canvis si així ho decideix qui l’administra.</span><span lang="es"><strong>Roca360</strong> continuará funcionando de forma independiente y sin cambios si así lo decide quien lo administra.</span></li>
-</ul><h3><span lang="ca">On es publica cada cosa?</span><span lang="es">¿Dónde se publica cada cosa?</span></h3>
+<p><span lang="ca"><strong>TriCursa</strong> desapareixerà i s’integrarà a Senderisme. Si només sou a TriCursa, entreu al grup de Senderisme.</span><span lang="es"><strong>TriCursa</strong> desaparecerá y se integrará en Senderismo. Si solo estáis en TriCursa, entrad en el grupo de Senderismo.</span></p>
+<p><span lang="ca">La fusió cultural es farà dins de <strong>Cultura Catalana</strong>. El grup de Museus desapareixerà. Al nou grup parlarem només en català, tant al xat com a les quedades.</span><span lang="es">La fusión cultural se hará dentro de <strong>Cultura Catalana</strong>. El grupo de Museos desaparecerá. En el nuevo grupo hablaremos solo en catalán, tanto en el chat como en las quedadas.</span></p>
+<p><span lang="ca"><strong>Canvi Físic</strong> només canvia de nom. L’antic grup de feina amplia la temàtica per incloure estudis, formació i intercanvis lingüístics.</span><span lang="es"><strong>Cambio Físico</strong> solo cambia de nombre. El antiguo grupo de empleo amplía su temática para incluir estudios, formación e intercambios de idiomas.</span></p>
+<p><span lang="ca">El grup <strong>+30</strong> s’eliminarà. <strong>Nadal</strong> es mantindrà fins a Reis i s’eliminarà després. Els plans tranquils es proposaran a <strong>Xat i Plans</strong>.</span><span lang="es">El grupo <strong>+30</strong> se eliminará. <strong>Nadal</strong> se mantendrá hasta Reyes y se eliminará después. Los planes tranquilos se propondrán en <strong>Xat i Plans</strong>.</span></p>
+<p><span lang="ca"><a href="#grups">Consulta tots els grups de BATEC</a>.</span><span lang="es"><a href="#grups">Consulta todos los grupos de BATEC</a>.</span></p>
+<h3><span lang="ca">On es publica cada cosa?</span><span lang="es">¿Dónde se publica cada cosa?</span></h3>
 <ul><li><span lang="ca"><strong>Avisos.</strong> Comunicats oficials i novetats de BATEC.</span><span lang="es"><strong>Avisos.</strong> Comunicados oficiales y novedades de BATEC.</span></li>
 <li><span lang="ca"><strong>Grups generals i temàtics.</strong> Converses, informació, propostes i enquestes.</span><span lang="es"><strong>Grupos generales y temáticos.</strong> Conversaciones, información, propuestas y encuestas.</span></li>
 <li><span lang="ca"><strong>Grups temporals.</strong> Coordinació de cada activitat amb les persones que hi assistiran.</span><span lang="es"><strong>Grupos temporales.</strong> Coordinación de cada actividad con las personas que asistirán.</span></li>
@@ -318,6 +319,31 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
 <li><span lang="ca"><strong>Organitzadors.</strong> Prepararan cada activitat, n’explicaran les condicions i coordinaran la trobada.</span><span lang="es"><strong>Organizadores.</strong> Prepararán cada actividad, explicarán sus condiciones y coordinarán la quedada.</span></li>
 <li><span lang="ca"><strong>Membres.</strong> Tothom pot participar, proposar plans i ajudar a organitzar-los sense haver de ser administrador.</span><span lang="es"><strong>Miembros.</strong> Todo el mundo puede participar, proponer planes y ayudar a organizarlos sin necesidad de ser administrador.</span></li>
 </ul><button class="back"><span lang="ca">Tanca l’apartat</span><span lang="es">Cerrar apartado</span></button></div></details>
+<details id="grups"><summary><span class="symbol"><svg class="" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" ><path d="M9 5h12M9 12h12M9 19h12M3 5h1M3 12h1M3 19h1"/></svg> </span><span><span class="name"><span lang="ca">Els nostres grups</span><span lang="es">Nuestros grupos</span></span><span class="intro"><span lang="ca">Què es fa a cada grup i en quines llengües.</span><span lang="es">Qué se hace en cada grupo y en qué idiomas.</span></span></span><svg class="chev" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" ><path d="M9 5l7 7-7 7"/></svg></summary>
+<div class="body"><p><span lang="ca"><strong>On va un pla polític?</strong> Per visitar el Parlament, trieu Cultura, Història i Patrimoni. Per debatre una llei o anar a una concentració davant del Parlament, trieu Debats i Actualitat.</span><span lang="es"><strong>¿Dónde va un plan político?</strong> Para visitar el Parlament, elegid Cultura, Història i Patrimoni. Para debatir una ley o ir a una concentración ante el Parlament, elegid Debats i Actualitat.</span></p>
+<details id="avisos" class="group"><summary><span><strong>Avisos</strong><small><span lang="ca">Comunicats en català</span><span lang="es">Comunicados en catalán</span></small></span></summary>
+<p><span lang="ca">Aquí publicaré els comunicats oficials, els canvis de funcionament i les novetats de BATEC.</span><span lang="es">Aquí publicaré los comunicados oficiales, los cambios de funcionamiento y las novedades de BATEC.</span></p></details>
+<details id="xat" class="group"><summary><span><strong>Xat i Plans</strong><small><span lang="ca">Català i castellà</span><span lang="es">Catalán y castellano</span></small></span></summary>
+<p><span lang="ca">El grup general per xerrar, conèixer gent i proposar plans socials, festes i activitats de lleure. Els plans tranquils, com ara fer un cafè, sopar, jugar al billar o anar a la bolera, també van aquí.</span><span lang="es">El grupo general para charlar, conocer gente y proponer planes sociales, fiestas y actividades de ocio. Los planes tranquilos, como tomar un café, cenar, jugar al billar o ir a la bolera, también van aquí.</span></p></details>
+<details id="natura" class="group"><summary><span><strong>Natura i Resistència</strong><small><span lang="ca">Català i castellà</span><span lang="es">Catalán y castellano</span></small></span></summary>
+<p><span lang="ca">Proposeu rutes de senderisme, sortides per córrer o anar en bici, curses d’asfalt i de muntanya, natació, triatlons i altres activitats de resistència i aventura.</span><span lang="es">Proponed rutas de senderismo, salidas para correr o ir en bici, carreras de asfalto y de montaña, natación, triatlones y otras actividades de resistencia y aventura.</span></p></details>
+<details id="fitnes" class="group"><summary><span><strong>Fitnes, Salut i Benestar</strong><small><span lang="ca">Català i castellà</span><span lang="es">Catalán y castellano</span></small></span></summary>
+<p><span lang="ca">Compartiu rutines d’entrenament, hàbits saludables i experiències relacionades amb el benestar.</span><span lang="es">Compartid rutinas de entrenamiento, hábitos saludables y experiencias relacionadas con el bienestar.</span></p></details>
+<details id="cultura" class="group"><summary><span><strong>Cultura, Història i Patrimoni</strong><small><span lang="ca">Només català al xat i a les quedades</span><span lang="es">Solo catalán en el chat y en las quedadas</span></small></span></summary>
+<p><span lang="ca">Museus, exposicions, tradicions, festes populars i visites al patrimoni. També hi caben activitats polítiques amb una finalitat cultural, històrica o divulgativa, com una visita al Parlament o una conferència sobre memòria històrica.</span><span lang="es">Museos, exposiciones, tradiciones, fiestas populares y visitas al patrimonio. También tienen cabida las actividades políticas con una finalidad cultural, histórica o divulgativa, como una visita al Parlament o una conferencia sobre memoria histórica.</span></p></details>
+<details id="debats" class="group"><summary><span><strong>Debats i Actualitat</strong><small><span lang="ca">Català i castellà</span><span lang="es">Catalán y castellano</span></small></span></summary>
+<p><span lang="ca">Compartiu notícies, contrasteu opinions i debatiu sobre política, societat i actualitat. Aquí podeu proposar i organitzar l’assistència a manifestacions, concentracions, assemblees i altres actes reivindicatius. Cal respectar les persones encara que no compartiu les seves idees.</span><span lang="es">Compartid noticias, contrastad opiniones y debatid sobre política, sociedad y actualidad. Aquí podéis proponer y organizar la asistencia a manifestaciones, concentraciones, asambleas y otros actos reivindicativos. Respetad a las personas aunque no compartáis sus ideas.</span></p></details>
+<details id="feina" class="group"><summary><span><strong>Feina, Formació i Oportunitats</strong><small><span lang="ca">Català i castellà · Altres llengües als intercanvis</span><span lang="es">Catalán y castellano · Otros idiomas en los intercambios</span></small></span></summary>
+<p><span lang="ca">Ofertes de feina, estudis, cursos, formació professional, beques, pràctiques, oposicions, orientació acadèmica i laboral i emprenedoria. També hi podeu crear grups d’estudi i organitzar <strong>intercanvis lingüístics</strong> per practicar altres llengües al xat o en una trobada.</span><span lang="es">Ofertas de empleo, estudios, cursos, formación profesional, becas, prácticas, oposiciones, orientación académica y laboral y emprendimiento. También podéis crear grupos de estudio y organizar <strong>intercambios de idiomas</strong> para practicar otras lenguas en el chat o en una quedada.</span></p></details>
+<details id="lab" class="group"><summary><span><strong>BATEC Lab</strong><small><span lang="ca">Català i castellà</span><span lang="es">Catalán y castellano</span></small></span></summary>
+<p><span lang="ca">Compartiu idees per a l’app, proposeu millores i comenteu les noves funcions. Si participeu en la beta privada, hi podeu comunicar errors i explicar com reproduir-los.</span><span lang="es">Compartid ideas para la app, proponed mejoras y comentad las nuevas funciones. Si participáis en la beta privada, podéis comunicar errores y explicar cómo reproducirlos.</span></p></details>
+<details id="stickers" class="group"><summary><span><strong>Stickers</strong><small><span lang="ca">Català i castellà</span><span lang="es">Catalán y castellano</span></small></span></summary>
+<p><span lang="ca">Compartiu i intercanvieu adhesius de WhatsApp. Respecteu la privacitat de les persones que hi apareixen.</span><span lang="es">Compartid e intercambiad stickers de WhatsApp. Respetad la privacidad de las personas que aparezcan en ellos.</span></p></details>
+<details id="roca360" class="group"><summary><span><strong>Roca360</strong><small><span lang="ca">Català i castellà · Grup autogestionat</span><span lang="es">Catalán y castellano · Grupo autogestionado</span></small></span></summary>
+<p><span lang="ca">Escalada i activitats relacionades. El grup podrà continuar dins de BATEC amb administració pròpia i sense canvis, si així ho decideix qui l’administra.</span><span lang="es">Escalada y actividades relacionadas. El grupo podrá continuar dentro de BATEC con administración propia y sin cambios si así lo decide quien lo administra.</span></p></details>
+<details id="nadal" class="group"><summary><span><strong>Nadal</strong><small><span lang="ca">Català i castellà · Temporal</span><span lang="es">Catalán y castellano · Temporal</span></small></span></summary>
+<p><span lang="ca">Grup temporal per coordinar les activitats nadalenques. <strong>S’eliminarà després de Reis</strong>, un cop passat el 6 de gener de 2027.</span><span lang="es">Grupo temporal para coordinar las actividades navideñas. <strong>Se eliminará después de Reyes</strong>, una vez pasado el 6 de enero de 2027.</span></p></details>
+<button class="back"><span lang="ca">Tanca l’apartat</span><span lang="es">Cerrar apartado</span></button></div></details>
 <details id="activitats"><summary><span class="symbol"><svg class="" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" ><path d="M5 5h14q2 0 2 2v12q0 2-2 2H5q-2 0-2-2V7q0-2 2-2M7 3v4m10-4v4M3 10h18M8 14h.1m3.9 0h.1m3.9 0h.1M8 17.5h.1m4 0h.1"/></svg> </span><span><span class="name"><span lang="ca">Activitats</span><span lang="es">Actividades</span></span><span class="intro"><span lang="ca">Propostes, inscripcions i assistència.</span><span lang="es">Propuestas, inscripciones y asistencia.</span></span></span><svg class="chev" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" ><path d="M9 5l7 7-7 7"/></svg></summary>
 <div class="body"><h3><span lang="ca">Com s’organitza una quedada?</span><span lang="es">¿Cómo se organiza una quedada?</span></h3>
 <p><span lang="ca">Qualsevol membre pot proposar i organitzar activitats respectant les normes. M’agradaria que tots hi poguéssiu contribuir i que l’organització no depengués només de mi.</span><span lang="es">Cualquier miembro puede proponer y organizar actividades respetando las normas. Me gustaría que todos pudierais contribuir y que la organización no dependiera solo de mí.</span></p>
@@ -346,8 +372,9 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
 <details id="normes"><summary><span class="symbol"><svg class="" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" ><path d="M12 2c2.8 2 5.7 3.1 9 3.8v5c0 5.4-3 8.6-9 11.2-6-2.6-9-5.8-9-11.2v-5C6.3 5.1 9.2 4 12 2ZM8.5 12l2.4 2.4 4.9-5"/></svg> </span><span><span class="name"><span lang="ca">Normes i convivència</span><span lang="es">Normas y convivencia</span></span><span class="intro"><span lang="ca">Drets, responsabilitats i privacitat.</span><span lang="es">Derechos, responsabilidades y privacidad.</span></span></span><svg class="chev" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" ><path d="M9 5l7 7-7 7"/></svg></summary>
 <div class="body"><h3><span lang="ca">Edat i llengua</span><span lang="es">Edad e idioma</span></h3>
 <p><span lang="ca">La comunitat oficial de WhatsApp continuarà reservada a <strong>persones de 18 anys o més</strong>.</span><span lang="es">La comunidad oficial de WhatsApp seguirá reservada a <strong>personas de 18 años o más</strong>.</span></p>
-<p><span lang="ca">El català serà la llengua oficial i preferent de BATEC. En fomentaré l’ús als grups, les activitats, les xarxes i les comunicacions de la comunitat. Als grups generals també podeu fer servir altres llengües, excepte als que tinguin una norma lingüística específica.</span><span lang="es">El catalán será la lengua oficial y preferente de BATEC. Fomentaré su uso en los grupos, las actividades, las redes y las comunicaciones de la comunidad. En los grupos generales también podéis utilizar otras lenguas, salvo en aquellos que tengan una norma lingüística específica.</span></p>
-<p><span lang="ca">A <strong>Cultura, Història i Patrimoni</strong> ens comunicarem només en català, tant al xat com a les quedades. Si n’esteu aprenent, aquest també és un espai per practicar. No cal parlar-lo perfectament.</span><span lang="es">En <strong>Cultura, Història i Patrimoni</strong> nos comunicaremos únicamente en catalán, tanto en el chat como en las quedadas. Si estáis aprendiendo, este también es un espacio para practicar. No hace falta hablarlo perfectamente.</span></p>
+<p><span lang="ca">El <strong>català i el castellà són cooficials</strong> als grups de BATEC. Cadascú pot triar en quina de les dues llengües s’expressa i ha de respectar la tria dels altres. El català és la llengua pròpia i preferent de la comunitat.</span><span lang="es">El <strong>catalán y el castellano son cooficiales</strong> en los grupos de BATEC. Cada persona puede elegir en cuál de las dos lenguas se expresa y debe respetar la elección de las demás. El catalán es la lengua propia y preferente de la comunidad.</span></p>
+<p><span lang="ca">A <strong>Cultura, Història i Patrimoni</strong> ens comuniquem <strong>només en català</strong>, tant al xat com a les quedades. Si n’esteu aprenent, hi podeu practicar sense por d’equivocar-vos.</span><span lang="es">En <strong>Cultura, Història i Patrimoni</strong> nos comunicamos <strong>solo en catalán</strong>, tanto en el chat como en las quedadas. Si estáis aprendiendo, podéis practicar sin miedo a equivocaros.</span></p>
+<p><span lang="ca">A <strong>Feina, Formació i Oportunitats</strong> també podeu fer servir altres llengües per aprendre-les i practicar-les en els intercanvis lingüístics.</span><span lang="es">En <strong>Feina, Formació i Oportunitats</strong> también podéis utilizar otros idiomas para aprenderlos y practicarlos en los intercambios lingüísticos.</span></p>
 <blockquote><span lang="ca">Aquest és l’últim avís que també es publicarà en castellà. A partir d’ara, tots els avisos i comunicats oficials seran íntegrament en català.</span><span lang="es">Este será el último aviso de la comunidad en castellano. A partir de ahora, todos los avisos y comunicados oficiales se harán íntegramente en catalán.</span></blockquote>
 <h3><span lang="ca">Convivència i resolució de conflictes</span><span lang="es">Convivencia y resolución de conflictos</span></h3>
 <p><span lang="ca">Si teniu un problema amb algú, podeu escriure’m en privat o parlar amb l’administrador del grup. No s’admetran atacs personals, assetjament, amenaces, difusió d’informació privada ni faltes de respecte, ni als grups ni a les activitats.</span><span lang="es">Si tenéis un problema con alguien, podéis escribirme por privado o hablar con el administrador del grupo. No se admitirán ataques personales, acoso, amenazas, difusión de información privada ni faltas de respeto, ni en los grupos ni durante las actividades.</span></p>
@@ -423,7 +450,8 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
 'use strict';
 const root=document.documentElement;
 const byId=id=>document.getElementById(id);
-const panels=[...document.querySelectorAll('details')];
+const panels=[...document.querySelectorAll('main > details')];
+const sections=[...document.querySelectorAll('details')];
 const languageButtons=[...document.querySelectorAll('[data-lang]')];
 const storage={
  get(key){try{return localStorage.getItem('batec-2027-'+key)}catch{return null}},
@@ -436,7 +464,7 @@ const labels={
 };
 function describe(id,text){byId(id).title=text;byId(id).setAttribute('aria-label',text)}
 function refresh(){
- const all=panels.every(p=>p.open);
+ const all=sections.every(p=>p.open);
  const words=labels[root.lang];
  root.classList.toggle('openall',all);
  byId('verb').textContent=words[all?5:4];
@@ -469,11 +497,11 @@ byId('theme').onclick=()=>{
  storage.set('theme',root.dataset.theme);refresh()
 };
 byId('toggle').onclick=()=>{
- const state=!panels.every(p=>p.open);
- panels.forEach(p=>p.open=state);refresh()
+ const state=!sections.every(p=>p.open);
+ sections.forEach(p=>p.open=state);refresh()
 };
+sections.forEach(p=>p.addEventListener('toggle',refresh));
 panels.forEach(p=>{
- p.addEventListener('toggle',refresh);
  p.querySelector('.back').onclick=()=>{
   p.open=false;p.querySelector('summary').focus({preventScroll:true});
   p.scrollIntoView({block:'start'});refresh();
@@ -482,11 +510,11 @@ panels.forEach(p=>{
 let saved;
 function preparePrint(){
  if(saved)return;
- saved=panels.map(p=>p.open);panels.forEach(p=>p.open=true)
+ saved=sections.map(p=>p.open);sections.forEach(p=>p.open=true)
 }
 function restore(){
  if(!saved)return;
- panels.forEach((p,i)=>p.open=saved[i]);saved=null;refresh()
+ sections.forEach((p,i)=>p.open=saved[i]);saved=null;refresh()
 }
 window.addEventListener('beforeprint',preparePrint);
 window.addEventListener('afterprint',restore);
@@ -509,8 +537,8 @@ document.querySelectorAll('dialog').forEach(box=>box.addEventListener('click',e=
  if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)box.close();
 }));
 function followHash(){
- const target=panels.find(p=>'#'+p.id===location.hash);
- if(target){target.open=true;target.scrollIntoView({block:'start'})}
+ const target=sections.find(p=>'#'+p.id===location.hash);
+ if(target){if(target.classList.contains("group"))byId("grups").open=true;target.open=true;target.scrollIntoView({block:'start'})}
 }
 window.addEventListener('hashchange',followHash);
 root.dataset.theme=storage.get('theme')==='dark'?'dark':'light';
