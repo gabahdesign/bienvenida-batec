@@ -129,11 +129,9 @@ html[lang=es] h1{font-size:min(4.85vw,3.72rem)}
 @media(max-width:350px){.brand svg.wordmark{width:87px}.tools>button{width:38px}}
 .art{background:var(--hero)}nav{position:relative;z-index:1}
 .socials{flex-wrap:wrap;gap:8px 22px}
-.network,.network a,.copyURL{display:inline-flex;align-items:center}
-.network a{min-height:44px;position:relative;z-index:1;gap:7px}
+.network,.network a{display:inline-flex;align-items:center}
+.network a{min-height:46px;padding:8px 6px;position:relative;z-index:1;gap:8px;touch-action:manipulation}.network a:hover{text-decoration:underline}.network a:active{opacity:.76}
 .network svg,.tools svg{pointer-events:none}
-.copyURL{justify-content:center;min-height:44px;min-width:42px;border-radius:12px;opacity:.82}
-.copyURL:hover{background:#8882;opacity:1}
 dialog{background:var(--surface);color:var(--ink);border:1px solid var(--line);border-radius:20px;max-width:calc(100% - 32px);width:420px;padding:27px;box-shadow:0 12px 70px #0003}
 dialog::backdrop{background:#0009}
 dialog h2{padding-right:22px;font-size:1.35rem}
@@ -144,9 +142,7 @@ dialog p{margin:12px 0 20px;line-height:1.5;color:var(--muted)}
 .action:hover{filter:brightness(.93)}
 .hint{font-size:.92rem;margin:20px 0 8px}
 .pdfView{font-weight:bold;font-size:.92rem;color:var(--accent);display:inline-block;padding:6px 0}
-#address{width:100%;font:inherit;padding:12px 8px;background:var(--tile);color:var(--ink);border:1px solid var(--line);border-radius:7px}
-#notice{position:fixed;bottom:30px;left:50%;transform:translateX(-50%);background:var(--ink);color:var(--surface);font-size:.93rem;box-shadow:0 4px 20px #0003;border-radius:10px;padding:10px 16px;z-index:20;text-align:center}
-@media print{dialog,dialog::backdrop,#notice,.copyURL{display:none!important}.network a{min-height:0}.brand svg.wordmark{width:95px}body{overflow:visible!important}}
+@media print{dialog,dialog::backdrop{display:none!important}.network a{min-height:0}.brand svg.wordmark{width:95px}body{overflow:visible!important}}
 </style>
 <noscript><style>.tools,.utility,.back{display:none}</style></noscript>
 <!--
@@ -289,7 +285,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
 <li><span lang="ca"><strong>WhatsApp.</strong> Serà l’espai de la comunitat oficial de BATEC per xerrar i organitzar les nostres quedades. Fer servir l’aplicació no dona permís per promocionar altres comunitats al nostre WhatsApp.</span><span lang="es"><strong>WhatsApp.</strong> Será el espacio de la comunidad oficial de BATEC para charlar y organizar nuestras quedadas. Usar la aplicación no da permiso para promocionar otras comunidades en nuestro WhatsApp.</span></li>
 <li><span lang="ca"><strong>Xarxes socials.</strong> Hi compartiré experiències de la comunitat i, abans del llançament, hi aniré presentant les funcions de la plataforma.</span><span lang="es"><strong>Redes sociales.</strong> Compartiré experiencias de la comunidad y, antes del lanzamiento, iré presentando las funciones de la plataforma.</span></li>
 </ul><p><span lang="ca">Els comptes de MOVE ja han canviat de nom. Ens trobareu com a <strong>@holabatec</strong> a les dues xarxes.</span><span lang="es">Las cuentas de MOVE ya han cambiado de nombre. Nos encontraréis como <strong>@holabatec</strong> en ambas redes.</span></p>
-<div class="socials"><div class="network"><a target="_blank" rel="noopener noreferrer" href="https://www.instagram.com/holabatec/" aria-label="Instagram @holabatec">Instagram</a><button type="button" class="copyURL" data-net="Instagram"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M15 5V4a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h1"/></svg></button></div><div class="network"><a target="_blank" rel="noopener noreferrer" href="https://www.tiktok.com/@holabatec" aria-label="TikTok @holabatec">TikTok</a><button type="button" class="copyURL" data-net="TikTok"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M15 5V4a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h1"/></svg></button></div></div>
+<div class="socials"><div class="network"><a target="_blank" rel="noopener noreferrer" href="https://www.instagram.com/holabatec/" aria-label="Instagram @holabatec"><svg class="" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" ><path d="M8 3h8q5 0 5 5v8q0 5-5 5H8q-5 0-5-5V8q0-5 5-5M16 12a4 4 0 1 1-8 0 4 4 0 1 1 8 0ZM17.5 6.5h.1"/></svg>Instagram</a></div><div class="network"><a target="_blank" rel="noopener noreferrer" href="https://www.tiktok.com/@holabatec" aria-label="TikTok @holabatec"><svg class="" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" ><path d="M14 3h2c.4 3.3 1.8 4.5 5 5v3a9 9 0 0 1-5-1.5v6.2a6 6 0 1 1-6-6v3.1a3 3 0 1 0 2.9 3V3Z"/></svg>TikTok</a></div></div>
 <button class="back"><span lang="ca">Tanca l’apartat</span><span lang="es">Cerrar apartado</span></button></div></details>
 <details id="comunitat"><summary><span class="symbol"><svg class="" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" ><path d="M15 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2M12.5 7a4 4 0 1 1-8 0 4 4 0 1 1 8 0M16 3.2a4 4 0 0 1 0 7.6M22 21v-2a4 4 0 0 0-3.5-4"/></svg> </span><span><span class="name"><span lang="ca">La comunitat</span><span lang="es">La comunidad</span></span><span class="intro"><span lang="ca">Reorganització dels grups de WhatsApp.</span><span lang="es">Reorganización de los grupos de WhatsApp.</span></span></span><svg class="chev" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" ><path d="M9 5l7 7-7 7"/></svg></summary>
 <div class="body"><h3>De MOVE a BATEC</h3>
@@ -410,7 +406,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
 
 </main>
 <footer><div class="wrap"><p><span lang="ca">Una nova identitat, una nova etapa i una última oportunitat per tornar a bategar.</span><span lang="es">Una nueva identidad, una nueva etapa y una última oportunidad para volver a latir.</span> <svg class="" width="29" height="29" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" ><path d="M20.5 4.8a5.6 5.6 0 0 0-7.9 0l-.6.7-.7-.7a5.6 5.6 0 0 0-7.9 8L12 21l8.5-8.2a5.6 5.6 0 0 0 0-8Z"/></svg></p>
-<div class="socials"><div class="network"><a target="_blank" rel="noopener noreferrer" href="https://www.instagram.com/holabatec/" aria-label="Instagram @holabatec"><svg class="" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" ><path d="M8 3h8q5 0 5 5v8q0 5-5 5H8q-5 0-5-5V8q0-5 5-5M16 12a4 4 0 1 1-8 0 4 4 0 1 1 8 0ZM17.5 6.5h.1"/></svg>@holabatec</a><button type="button" class="copyURL" data-net="Instagram"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M15 5V4a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h1"/></svg></button></div><div class="network"><a target="_blank" rel="noopener noreferrer" href="https://www.tiktok.com/@holabatec" aria-label="TikTok @holabatec"><svg class="" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" ><path d="M14 3h2c.4 3.3 1.8 4.5 5 5v3a9 9 0 0 1-5-1.5v6.2a6 6 0 1 1-6-6v3.1a3 3 0 1 0 2.9 3V3Z"/></svg>@holabatec</a><button type="button" class="copyURL" data-net="TikTok"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M15 5V4a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h1"/></svg></button></div></div>
+<div class="socials"><div class="network"><a target="_blank" rel="noopener noreferrer" href="https://www.instagram.com/holabatec/" aria-label="Instagram @holabatec"><svg class="" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" ><path d="M8 3h8q5 0 5 5v8q0 5-5 5H8q-5 0-5-5V8q0-5 5-5M16 12a4 4 0 1 1-8 0 4 4 0 1 1 8 0ZM17.5 6.5h.1"/></svg>@holabatec</a></div><div class="network"><a target="_blank" rel="noopener noreferrer" href="https://www.tiktok.com/@holabatec" aria-label="TikTok @holabatec"><svg class="" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" ><path d="M14 3h2c.4 3.3 1.8 4.5 5 5v3a9 9 0 0 1-5-1.5v6.2a6 6 0 1 1-6-6v3.1a3 3 0 1 0 2.9 3V3Z"/></svg>@holabatec</a></div></div>
 <div class="end"><span><span lang="ca">Última actualització</span><span lang="es">Última actualización</span> <time datetime="2026-12-18">18.12.2026</time></span><a href="#top"><span lang="ca">Torna a dalt</span><span lang="es">Volver arriba</span></a></div>
 </div></footer>
 
@@ -423,12 +419,6 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
 <p class="hint"><span lang="ca">Si no s’obre la finestra d’impressió, obre el PDF i imprimeix-lo des del visor.</span><span lang="es">Si no se abre la ventana de impresión, abre el PDF e imprime desde el visor.</span></p>
 <a class="pdfView" id="pdfView" href="./batec-2027-ca.pdf" target="_blank" rel="noopener"><span lang="ca">Obre el PDF</span><span lang="es">Abrir el PDF</span></a>
 </dialog>
-<dialog id="fallback" aria-labelledby="manual">
-<form method="dialog"><button class="dismiss" value="close">×</button></form>
-<h2 id="manual"><span lang="ca">Copia l’enllaç</span><span lang="es">Copia el enlace</span></h2>
-<p><span lang="ca">Mantén premut l’enllaç per copiar-lo i enganxa’l al navegador.</span><span lang="es">Mantén pulsado el enlace para copiarlo y pégalo en el navegador.</span></p>
-<input aria-labelledby="manual" type="text" id="address" readonly></dialog>
-<div id="notice" role="status" hidden></div>
 <script>
 'use strict';
 const root=document.documentElement;
@@ -462,10 +452,6 @@ function language(code){
  const filename='batec-2027-'+root.lang+'.pdf';
  const pdf=(location.protocol==='file:'?'https://gabahdesign.github.io/bienvenida-batec/':'./')+filename;
  byId('pdfView').href=pdf;byId('download').href=pdf;byId('download').download=filename;
- document.querySelectorAll('.copyURL').forEach(button=>{
- const name=(ca?(button.dataset.net==='Instagram'?'Copia l’enllaç d’':'Copia l’enllaç de '):'Copiar enlace de ')+button.dataset.net;
- button.title=name;button.setAttribute('aria-label',name);
- });
  document.querySelectorAll('.dismiss').forEach(b=>b.setAttribute('aria-label',ca?'Tanca':'Cerrar'));
  languageButtons.forEach(b=>b.setAttribute('aria-pressed',String(b.getAttribute('data-lang')===root.lang)));
  refresh();
@@ -522,20 +508,6 @@ document.querySelectorAll('dialog').forEach(box=>box.addEventListener('click',e=
  const r=box.getBoundingClientRect();
  if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)box.close();
 }));
-let cancelNotice;
-document.querySelectorAll('.copyURL').forEach(button=>{
- button.onclick=async()=>{
-  const url=button.previousElementSibling.href;
-  try{
-   await navigator.clipboard.writeText(url);
-   const msg=byId('notice');
-   msg.textContent=(root.lang==='ca'?'Enllaç copiat':'Enlace copiado')+' · '+button.dataset.net;
-   msg.hidden=false;clearTimeout(cancelNotice);cancelNotice=setTimeout(()=>msg.hidden=true,2400);
-  }catch{
-   const addr=byId('address');addr.value=url;byId('fallback').showModal();addr.focus();addr.select();
-  }
- };
-});
 function followHash(){
  const target=panels.find(p=>'#'+p.id===location.hash);
  if(target){target.open=true;target.scrollIntoView({block:'start'})}
